@@ -1,0 +1,18 @@
+{
+  "name": "mern-todo-app",
+  "version": "1.0.0",
+  "description": "Interactive MERN Todo Application",
+  "main": "index.js",
+  "scripts": {
+    "install-backend": "cd app/backend && npm install",
+    "install-frontend": "cd app/frontend && npm install",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "start-backend": "cd app/backend && npm start",
+    "start-frontend": "cd app/frontend && npm start",
+    "dev-backend": "cd app/backend && npm run dev",
+    "build-frontend": "cd app/frontend && npm run build"
+  },
+  "keywords": ["mern", "todo", "mongodb", "express", "react", "node"],
+  "author": "",
+  "license": "ISC"
+}
